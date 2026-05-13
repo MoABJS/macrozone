@@ -35,7 +35,7 @@ export default function HomeScreen() {
       <MacroGrid meals={meals} />
       <CopyButton meals={meals} />
       <ReminderToggle />
-      <RecentMeals meals={meals} onDelete={loadMeals} />
+      <RecentMeals meals={meals} onOperation={loadMeals} />
     </ScrollView>
   );
 }

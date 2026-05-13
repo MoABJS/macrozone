@@ -69,7 +69,7 @@ export default function AddMealScreen() {
 
       <View style={styles.row}>
         <TextInput
-          style={[styles.input, styles.rowInput]}
+          style={[styles.input, styles.rowInput, { fontSize: 14 }]}
           placeholder="Protein (g)"
           placeholderTextColor={colors.textSecondary}
           keyboardType="numeric"

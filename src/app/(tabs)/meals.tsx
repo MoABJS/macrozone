@@ -45,7 +45,7 @@ export default function MealsScreen() {
               protein={meal.protein}
               carbs={meal.carbs}
               fat={meal.fat}
-              onDelete={loadMeals}
+              onOperation={loadMeals}
             />
           ))
         )}

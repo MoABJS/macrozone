@@ -36,6 +36,8 @@ export const deleteMeal = async (id: string): Promise<void> => {
   await AsyncStorage.setItem(MEALS_KEY, JSON.stringify(filtered));
 };
 
+export const updateMeal = async (id: string) => {};
+
 export const clearAllMeals = async (): Promise<void> => {
   await AsyncStorage.removeItem(MEALS_KEY);
 };
